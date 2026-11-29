@@ -82,7 +82,7 @@ export const novemberFollowThroughSessions: PLCSession[] = [
     sessionInfo: {
       overview: "This session continues the November 16–20 lesson-improvement cycle by making one success criterion useful to students. Teachers use an existing lesson to plan a self-check that asks students to find evidence in their work, revise one part, and explain the improvement.\n\nPeer examination helps refine the task and access supports. Teachers leave with one feasible change and an evidence plan, then carry the same lesson into Tuesday’s feedback rehearsal.",
       whyItMatters: "A visible criterion becomes useful when students apply it to their own scientific reasoning, not simply check that work is complete.",
-      learningArc: "November 23: criterion and student self-check → November 24: feedback, revision, and a new comparable check → November 30: review actual evidence and choose a next action. No PLC is scheduled during Thanksgiving recess, November 25–27.",
+      learningArc: "November 23: criterion and student self-check → November 24: feedback, revision, and a new comparable check. November 30 begins a new post-break cycle by internalizing a lesson for that week; any evidence from this routine, if it was taught, carries into that cycle. No PLC is scheduled during Thanksgiving recess, November 25–27.",
       teacherTakeaways: ["One student-facing self-check tied to scientific reasoning.", "An access support that preserves rigor.", "One revision to an existing lesson.", "A teaching date and plan for initial and revised samples."],
     },
   },
@@ -107,7 +107,7 @@ export const novemberFollowThroughSessions: PLCSession[] = [
       { time: "4:00", duration: "6 min", activity: "Specify Revision and a Fresh Task", description: "Name what students will revise after feedback. Draft a short fresh task with changed data, model, or context that checks the same reasoning at the same demand—not a more difficult new topic.", lead: "all" },
       { time: "10:00", duration: "18 min", activity: "Rehearse Feedback That Returns the Thinking", description: "Pairs take two 9-minute turns: explain the initial response/task (2), partner plays a student while the teacher rehearses feedback and self-check (4), revise the plan (3). Triads take three 6-minute turns: context (1), rehearsal (3), revision (2).", lead: "all" },
       { time: "28:00", duration: "12 min", activity: "Finalize the Individual Check and Access Plan", description: "Prepare the fresh check, exemplar, and criterion. Students apply the criterion individually without an additional corrective teacher prompt. Retain required supports; decide pacing, materials/setup, and collection timing. Protect student thinking and revision time.", lead: "all" },
-      { time: "40:00", duration: "6 min", activity: "Set a Realistic Teaching and Evidence Plan", description: "Record a teaching date before or after recess. For November 30, bring the task/criterion, 3–5 students’ de-identified initial, revised, and new-check responses if available, plus notes on supports and prompts actually used. No PLC during Thanksgiving recess, November 25–27.", lead: "all" },
+      { time: "40:00", duration: "6 min", activity: "Set a Realistic Teaching and Evidence Plan", description: "Record a teaching date before or after recess. If this routine is taught before recess, keep the task/criterion and 3–5 students’ de-identified initial, revised, and new-check responses for review in the next cycle. The November 30 PLC begins a new lesson cycle. No PLC during Thanksgiving recess, November 25–27.", lead: "all" },
     ],
     facilitatorNotes: [
       { slide: "Keep the same criterion", role: "all", note: "Ask: What will students actually revise after feedback? The new task should reveal the same reasoning at the same demand, not introduce a harder topic." },
@@ -123,7 +123,7 @@ export const novemberFollowThroughSessions: PLCSession[] = [
     sessionInfo: {
       overview: "Teachers return to Monday’s lesson and rehearse the feedback-to-revision routine with a colleague. They then design a short new comparable task that checks whether students can apply the same reasoning individually, with required supports retained.\n\nThe session closes with a realistic teaching date and plan for initial, revised, and new-check responses. Existing lesson plans and working tools are sufficient.",
       whyItMatters: "A revised answer shows how students used feedback. A new comparable task provides a separate opportunity to examine whether they can apply the same reasoning without an additional corrective prompt.",
-      learningArc: "The November 23 self-check becomes a rehearsed feedback, revision, and individual-check routine on November 24. Actual work is reviewed November 30 if available; Thanksgiving recess is November 25–27.",
+      learningArc: "The November 23 self-check becomes a rehearsed feedback, revision, and individual-check routine on November 24. Any actual work from this routine, if it was taught, is reviewed in the next cycle; November 30 begins a new post-break lesson cycle. Thanksgiving recess is November 25–27.",
       teacherTakeaways: ["A rehearsed feedback prompt and student revision action.", "A fresh comparable individual check.", "An access, pacing, and materials plan.", "A realistic teaching date and evidence collection plan."],
     },
   },
