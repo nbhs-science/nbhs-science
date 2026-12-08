@@ -2,6 +2,7 @@
 // Design: Command Center Dashboard — Work Sans + Merriweather, NBHS Red (#B30000), Dark sidebar
 
 import { novemberFollowThroughSessions } from "./novemberFollowThrough";
+import { december2026PLCSessions } from "./december2026PLC";
 
 export type Role = "me" | "gilbert" | "mccauley" | "gagnon" | "gifford" | "all";
 
@@ -3850,6 +3851,7 @@ export const plcSessions: PLCSession[] = [
   },
 
   ...novemberFollowThroughSessions,
+  ...december2026PLCSessions,
 ];
 
 for (const session of plcSessions) {
